@@ -48,7 +48,7 @@ tiktoken==0.8.0
 tokenizers==0.20.1
 tqdm==4.66.5
 typing_extensions==4.12.2
-urllib3==2.2.3
+urllib3==2.6.0
 Werkzeug==3.0.4
 yarl==1.15.3
 zipp==3.20.2
