@@ -27,7 +27,7 @@ Jinja2==3.1.4
 jiter==0.6.1
 jsonschema==4.23.0
 jsonschema-specifications==2024.10.1
-litellm==1.49.4
+litellm==1.83.0
 MarkupSafe==3.0.1
 multidict==6.1.0
 openai==1.51.2
